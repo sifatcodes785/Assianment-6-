@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assianment-6</title>
+  </head>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@5"
+    rel="stylesheet"
+    type="text/css"
+  />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <body>
+    <header>
+      <section id="header">
+        <section class="bg-gray-100 rounded border-b-1 border-[#C6BDBD]">
+          <nav class="py-[34px] mx-[87px] flex justify-between">
+            <section>
+              <h2 class="text-xl flex font-bold w-[72px] h-[28px]">
+                English <img class="" src="assets/logo.png" alt="" /> জানালা
+              </h2>
+            </section>
+            <section>
+              <button
+                onclick="loadQuestions()"
+                class="btn btn-outline font-bold w-[80px] h-[40px] border border-[#422AD5] btn-primary"
+              >
+                <img src="assets/fa-circle-question.png" alt="" />
+                FAQ
+              </button>
+
+              <button
+                onclick="loadButtons()"
+                class="btn btn-outline font-bold w-[95px] h-[40px] border border-[#422AD5] btn-primary"
+              >
+                <img src="assets/fa-book-open.png" alt="" />
+                Learn
+              </button>
+
+              <button
+                class="btn btn-outline font-bold w-[102px] h-[40px] border border-[#422AD5] btn-primary"
+              >
+                <img src="assets/fa-arrow-right-from-bracket.png" alt="" />
+                Logout
+              </button>
+            </section>
+          </nav>
+        </section>
+
+        <section id="section1" class="mx-[96px] flex gap-[250px]">
+          <div class="py-[215px]">
+            <h1 class="text-3xl font-bold">
+              <span class="text-sky-500"> English </span> is Easy!!
+            </h1>
+            <br />
+            <p class="w-[727px] h-[102px]">
+              আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+              আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে
+              যাবে অন্য একটি Level এ
+            </p>
+
+            <input
+              class="text-sm border border-[#18181B20] w-[320px] h-[40px] px-[10px] rounded-sm"
+              type="text"
+              placeholder="Enter Your Name"
+            />
+            <br />
+            <br />
+            <input
+              class="text-sm border border-[#18181B20] w-[320px] h-[40px] px-[10px] rounded-sm"
+              type="password"
+              name=""
+              id=""
+              placeholder="Enter Your Password"
+            />
+            <br />
+            <br />
+            <button
+              class="w-[114px] h-[40px] bg-[#3D26C7] text-white text-sm rounded-sm"
+            >
+              Get Started
+            </button>
+          </div>
+          <div>
+            <img src="assets/hero-student.png" alt="" />
+          </div>
+        </section>
+      </section>
+      <br />
+      <br />
+      <section id="section2" class="text-center">
+        <h1 class="text-4xl font-bold">
+          <span class="text-sky-500">Let's </span> Learn Vocabularies
+        </h1>
+        <br />
+        <div id="allLevels" class="flex gap-[15px] justify-center"></div>
+
+        <div></div>
+
+        <br />
+
+        <div
+          id="cardContainer"
+          class="bg-[#F8F8F8] rounded-3xl p-[30px] mx-[80px] gap-[30px] flex grid grid-cols-3"
+        ></div>
+      </section>
+    </header>
+    <br />
+    <br />
+    <br />
+    <br />
+    <main>
+      <section id="question" class="px-[96px]">
+        <div class="text-center">
+          <h1 class="text-4xl font-bold">
+            <span class="text-sky-500"> Frequently </span> Asked Questions
+          </h1>
+          <br />
+        </div>
+        <div class="collapse collapse-plus bg-base-100 border border-base-300">
+          <input type="radio" name="my-accordion-3" checked="checked" />
+          <div class="collapse-title font-semibold bg-[#F8F8F8]">
+            How can I start learning English on this website?
+          </div>
+
+          <div class="collapse-content text-sm bg-[#F8F8F8]">
+            You can start by exploring our beginner lessons, interactive
+            exercises, and quizzes. We also offer structured courses to guide
+            you step by step.
+          </div>
+        </div>
+        <br />
+        <div
+          class="bg-[#F8F8F8] collapse collapse-plus bg-base-100 border border-base-300"
+        >
+          <input type="radio" name="my-accordion-3" />
+          <div class="collapse-title font-semibold">
+            Is this website free to use?
+          </div>
+          <div class="bg-[#F8F8F8] collapse-content text-sm">
+            You can start by exploring our beginner lessons, interactive
+            exercises, and quizzes. We also offer structured courses to guide
+            you step by step.
+          </div>
+        </div>
+        <br />
+
+        <div
+          class="bg-[#F8F8F8] collapse collapse-plus bg-base-100 border border-base-300"
+        >
+          <input type="radio" name="my-accordion-3" />
+          <div class="collapse-title font-semibold">
+            3. Do I need to create an account?
+          </div>
+          <div class="bg-[#F8F8F8] collapse-content text-sm">
+            You can start by exploring our beginner lessons, interactive
+            exercises, and quizzes. We also offer structured courses to guide
+            you step by step.
+          </div>
+        </div>
+        <br />
+        <div
+          class="bg-[#F8F8F8] collapse collapse-plus bg-base-100 border border-base-300"
+        >
+          <input type="radio" name="my-accordion-3" />
+          <div class="bg-[#F8F8F8] collapse-title font-semibold">
+            4. How can I build my English vocabulary?
+          </div>
+          <div class="bg-[#F8F8F8] collapse-content text-sm">
+            You can start by exploring our beginner lessons, interactive
+            exercises, and quizzes. We also offer structured courses to guide
+            you step by step.
+          </div>
+        </div>
+        <br />
+        <div
+          class="bg-[#F8F8F8] collapse collapse-plus bg-base-100 border border-base-300"
+        >
+          <input type="radio" name="my-accordion-3" />
+          <div class="bg-[#F8F8F8] collapse-title font-semibold">
+            5. Do you offer certificates for completed courses?
+          </div>
+          <div class="bg-[#F8F8F8] collapse-content text-sm">
+            You can start by exploring our beginner lessons, interactive
+            exercises, and quizzes. We also offer structured courses to guide
+            you step by step.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/index.js"></script>
+    <script src="js/button.js"></script>
+  </body>
+</html>
